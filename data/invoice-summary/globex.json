@@ -1,0 +1,247 @@
+{
+  "companyName": "Tidewell Hosting Limited",
+  "accountCode": "globex",
+  "customerName": "Globex Corporation",
+  "customerAddress": "88 Harbour Road, Southampton SO14 2AA",
+  "contact": "Finance team",
+  "items": [
+    {
+      "invNumber": "INV-2041",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "16-01-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2042",
+      "description": "Remote hands",
+      "value": 120.0,
+      "paymentDue": "30-01-2026",
+      "paid": 120.0
+    },
+    {
+      "invNumber": "INV-2043",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "14-02-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2044",
+      "description": "IP address block",
+      "value": 35.0,
+      "paymentDue": "16-02-2026",
+      "paid": 35.0
+    },
+    {
+      "invNumber": "INV-2045",
+      "description": "Firewall service",
+      "value": 210.0,
+      "paymentDue": "18-02-2026",
+      "paid": 210.0
+    },
+    {
+      "invNumber": "INV-2046",
+      "description": "Bandwidth, 1 Gbps commit",
+      "value": 420.0,
+      "paymentDue": "26-02-2026",
+      "paid": 420.0
+    },
+    {
+      "invNumber": "INV-2047",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "10-03-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2048",
+      "description": "Firewall service",
+      "value": 210.0,
+      "paymentDue": "11-03-2026",
+      "paid": 210.0
+    },
+    {
+      "invNumber": "INV-2049",
+      "description": "Bandwidth, 1 Gbps commit",
+      "value": 420.0,
+      "paymentDue": "13-03-2026",
+      "paid": 420.0
+    },
+    {
+      "invNumber": "INV-2050",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "26-04-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2051",
+      "description": "Bandwidth, 1 Gbps commit",
+      "value": 420.0,
+      "paymentDue": "27-04-2026",
+      "paid": 420.0
+    },
+    {
+      "invNumber": "INV-2052",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "12-05-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2053",
+      "description": "Remote hands",
+      "value": 120.0,
+      "paymentDue": "22-05-2026",
+      "paid": 120.0
+    },
+    {
+      "invNumber": "INV-2054",
+      "description": "IP address block",
+      "value": 35.0,
+      "paymentDue": "30-05-2026",
+      "paid": 35.0
+    },
+    {
+      "invNumber": "INV-2055",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "24-06-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2056",
+      "description": "IP address block",
+      "value": 35.0,
+      "paymentDue": "29-06-2026",
+      "paid": 35.0
+    },
+    {
+      "invNumber": "INV-2057",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "13-07-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2058",
+      "description": "Firewall service",
+      "value": 210.0,
+      "paymentDue": "16-07-2026",
+      "paid": 210.0
+    },
+    {
+      "invNumber": "INV-2059",
+      "description": "Bandwidth, 1 Gbps commit",
+      "value": 420.0,
+      "paymentDue": "23-07-2026",
+      "paid": 420.0
+    },
+    {
+      "invNumber": "INV-2060",
+      "description": "Remote hands",
+      "value": 120.0,
+      "paymentDue": "31-07-2026",
+      "paid": 120.0
+    },
+    {
+      "invNumber": "INV-2061",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "14-08-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2062",
+      "description": "Bandwidth, 1 Gbps commit",
+      "value": 420.0,
+      "paymentDue": "18-08-2026",
+      "paid": 420.0
+    },
+    {
+      "invNumber": "INV-2063",
+      "description": "Remote hands",
+      "value": 120.0,
+      "paymentDue": "31-08-2026",
+      "paid": 120.0
+    },
+    {
+      "invNumber": "INV-2064",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "05-09-2026",
+      "paid": 0.0
+    },
+    {
+      "invNumber": "INV-2065",
+      "description": "Remote hands",
+      "value": 120.0,
+      "paymentDue": "27-09-2026",
+      "paid": 120.0
+    },
+    {
+      "invNumber": "INV-2066",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "13-10-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2067",
+      "description": "IP address block",
+      "value": 35.0,
+      "paymentDue": "16-10-2026",
+      "paid": 35.0
+    },
+    {
+      "invNumber": "INV-2068",
+      "description": "Firewall service",
+      "value": 210.0,
+      "paymentDue": "26-10-2026",
+      "paid": 210.0
+    },
+    {
+      "invNumber": "INV-2069",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "03-11-2026",
+      "paid": 650.0
+    },
+    {
+      "invNumber": "INV-2070",
+      "description": "Firewall service",
+      "value": 210.0,
+      "paymentDue": "10-11-2026",
+      "paid": 210.0
+    },
+    {
+      "invNumber": "INV-2071",
+      "description": "Bandwidth, 1 Gbps commit",
+      "value": 420.0,
+      "paymentDue": "12-11-2026",
+      "paid": 420.0
+    },
+    {
+      "invNumber": "INV-2072",
+      "description": "Remote hands",
+      "value": 120.0,
+      "paymentDue": "16-11-2026",
+      "paid": 0.0
+    },
+    {
+      "invNumber": "INV-2073",
+      "description": "Colocation, half rack",
+      "value": 650.0,
+      "paymentDue": "06-12-2026",
+      "paid": 0.0
+    },
+    {
+      "invNumber": "INV-2074",
+      "description": "Bandwidth, 1 Gbps commit",
+      "value": 420.0,
+      "paymentDue": "29-12-2026",
+      "paid": 0.0
+    }
+  ]
+}
